@@ -26,7 +26,7 @@ def run_python_file(working_directory, file_path, args=[]):
             text=True
         )
 
-        if not process.stdout:
+        if not process.stdout and not process.stderr:
             return "No output produced."
         
         if process.returncode != 0:
